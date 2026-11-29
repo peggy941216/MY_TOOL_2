@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1795948175|2120650354';
+const CACHE_VERSION = '1795948486|64184595';
 /** @type {string} */
 const CACHE_PREFIX = 'Story_Editor(new-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
