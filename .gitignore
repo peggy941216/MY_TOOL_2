@@ -1,4 +1,4 @@
-*.pck
+
 *.exe
 *.zip
 .godot/
